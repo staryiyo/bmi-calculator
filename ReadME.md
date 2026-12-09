@@ -58,7 +58,7 @@ And this is the interface of the site:
 
 ```
 npm install
-node server.js
+node app.js
 ```
 
 Then open http://localhost:3000
